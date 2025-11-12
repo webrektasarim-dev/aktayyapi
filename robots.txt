@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+
+# Sitemaps
+Sitemap: https://www.aktayyapi.com/sitemap.xml
+
+# Disallow specific paths
+Disallow: /admin/
+Disallow: /private/
+
+
